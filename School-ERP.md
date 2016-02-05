@@ -1,8 +1,6 @@
 
-         ![web based school management software](https://www.expatads.com/adpics1/2016/1/Web-Based-School-Management-Software568e4c4d3a63b7ff94f0.jpg)
+  
 
-
- 
 Web based school management software is one of the amazing software which enhance the technology to improve the infra structure of school and colleges. This Web based school management software runs in a dynamic platform which allows educational institute to manage their whole organization through web. It nurtures the interaction between school, teachers, students and parents in a most effective way.
 The main features of Web based school management software  is to maintain the pay roll, attendance management, time table management, principal to teacher interaction, parents to school interaction,   parents to teacher interaction, teacher to student interaction, financial  assistance procedure, online payment acceptance of fee, access progress of child in each and every subject.
 
